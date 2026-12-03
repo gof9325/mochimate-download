@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MochiMate — デスクトップのすみに、今日のタスク</title>
+<meta name="description" content="デスクトップのすみに置く、小さなタスクとメモのウィンドウ。データは自分の PC に保存。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="mochi.png">
+<link rel="stylesheet" href="style.css">
+<style>body { font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="mochi.png" alt=""><a href="ja.html">MochiMate</a>
+    <nav><a href="#start">はじめて開くとき</a><details class="lang"><summary aria-label="Language">🌐 日本語</summary><div><a href="index.html" lang="ko">한국어</a><a href="en.html" lang="en">English</a><a href="ja.html" lang="ja" aria-current="true">日本語</a></div></details></nav>
+  </header>
+
+  <section class="card hero">
+    <img src="mochi.png" alt="">
+    <h1>デスクトップのすみに、今日のタスク</h1>
+    <p>いつも手前に置ける、小さなタスクとメモのウィンドウ。<br>
+       コピーした文を、ひと押しでメモに残せます。</p>
+    <!-- The newest release's asset, as on index.html. -->
+    <a class="download" href="https://github.com/gof9325/mochimate-download/releases/latest/download/MochiMate.exe">Windows 用 無料ダウンロード</a>
+    <p class="under">約 29MB · インストール不要 · <a href="#start">青い警告が出たら</a></p>
+    <p class="under">日本語訳は確認中です。おかしな表現があれば <a href="mailto:gwer9325@gmail.com">メール</a> で教えてください。</p>
+  </section>
+
+  <section class="card">
+    <h2>できること</h2>
+    <ul>
+      <li><b>タスク</b> — 日付ごとのタスク、グループ、カレンダー、検索。やり残しは翌日に持ち越せます</li>
+      <li><b>📥 保存</b> — 選んだプログラムでコピーすると、マウスの横にボタンが出ます。押したものだけがメモに残ります（LINE での動作は確認中です）</li>
+      <li><b>データは自分の PC に</b> — 運営者のサーバーはありません。1日1回、PC の中に自動でバックアップします</li>
+    </ul>
+    <p class="muted">無料で使えます。アプリの中に「MochiMate プロ」という項目がありますが、日本ではまだ購入できません。
+       言語はメニューの「言語 (Language)」で変えられます。</p>
+  </section>
+
+  <section class="card" id="start">
+    <h2>はじめて開くとき</h2>
+    <p>MochiMate は <b>exe ファイル1つ</b>で動きます。Microsoft の「コード署名」をまだしていないため、最初だけ Windows が青い警告を出すことがあります。
+       ダウンロード元がこのページであることを確かめてから開いてください。</p>
+    <ol class="steps">
+      <li><p>ダウンロードした <b>MochiMate.exe</b> をダブルクリックします。</p></li>
+      <li>
+        <p>「Windows によって PC が保護されました」と出たら、<b>「詳細情報」</b>を押します。</p>
+        <div class="smartscreen" aria-hidden="true">
+          <div class="ss-title">Windows によって PC が保護されました</div>
+          <div class="ss-text">Microsoft Defender SmartScreen は認識されないアプリの起動を停止しました。</div>
+          <div class="ss-link"><span class="ss-mark">詳細情報</span></div>
+          <div class="ss-buttons"><span class="ss-btn">実行しない</span></div>
+        </div>
+      </li>
+      <li>
+        <p>アプリ名が MochiMate.exe であることを確かめて、<b>「実行」</b>を押します。「発行元：不明な発行元」と表示されます。</p>
+        <div class="smartscreen" aria-hidden="true">
+          <div class="ss-title">Windows によって PC が保護されました</div>
+          <div class="ss-text">アプリ: MochiMate.exe<br>発行元: 不明な発行元</div>
+          <div class="ss-buttons"><span class="ss-btn ss-mark">実行</span><span class="ss-btn">実行しない</span></div>
+        </div>
+      </li>
+    </ol>
+    <p class="muted">ブラウザーが「一般的にダウンロードされていません」と表示したら、ダウンロード一覧の「…」→「保存」→「保持する」を選びます。表示はブラウザーによって異なります。
+       会社の PC で開けないときは、会社のシステム担当者に相談してください。<br>
+       タスクとメモは「ドキュメント\MochiMate」に保存されます。使うのをやめるときは、exe とこのフォルダーを削除してください。</p>
+  </section>
+
+  <footer><a href="privacy.html#ja">プライバシーポリシー</a> · <a href="fonts.html">フォントのライセンス</a> · <a href="mailto:gwer9325@gmail.com">お問い合わせ</a></footer>
+</div>
+</body>
+</html>

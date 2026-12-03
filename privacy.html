@@ -12,10 +12,10 @@
 <div class="wrap">
   <header class="top">
     <img src="mochi.png" alt=""><a href="index.html">모찌메이트</a>
-    <nav><a href="index.html#start">처음 실행</a><a href="notes.html">패치노트</a></nav>
+    <nav><a href="index.html#start">처음 실행</a><a href="notes.html">패치노트</a><details class="lang"><summary aria-label="Language">🌐 Language</summary><div><a href="privacy.html#ko" lang="ko">한국어</a><a href="privacy.html#en" lang="en">English</a><a href="privacy.html#ja" lang="ja">日本語</a></div></details></nav>
   </header>
 
-  <article class="card">
+  <article class="card" id="ko">
     <h2>개인정보처리방침</h2>
     <p class="muted">시행일: 2026년 12월 3일</p>
     <p>모찌메이트 운영자(이하 「운영자」)는 PC 프로그램 「모찌메이트」(이하 「프로그램」)를 제공하면서 이용자의 개인정보를 다음과 같이 다룹니다.
@@ -43,9 +43,6 @@
     <p>모찌메이트가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은
        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의
        제한적 사용(Limited Use) 요건을 포함해 이를 준수합니다. Google 사용자 데이터를 광고에 쓰거나, 판매하거나, 운영자 등 사람이 열람하지 않습니다.</p>
-    <p lang="en">MochiMate's use and transfer of information received from Google APIs adheres to the
-       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.
-       Sign-in shows the account's name and email in the app. Cloud backup, if you turn it on, stores your tasks, memos and settings only in the app's own hidden folder of your Google Drive.</p>
 
     <h3>3. 인터넷 연결</h3>
     <ul>
@@ -71,6 +68,112 @@
 
     <h3>7. 변경</h3>
     <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+  </article>
+
+  <article class="card" id="en" lang="en">
+    <h2>Privacy policy (English)</h2>
+    <p class="muted">Effective December 3, 2026</p>
+    <p>The MochiMate operator ("we") handles personal information in the PC program MochiMate ("the program") as follows.
+       MochiMate has no server of ours. Tasks and memos are stored only on your PC and, if you turn it on, in your own Google Drive; they are not sent to us.</p>
+
+    <h3>1. What the program stores on your PC</h3>
+    <p>In Documents\MochiMate (on a PC used since before 1.14: Documents\모찌메이트).</p>
+    <ul>
+      <li><b>Tasks, memos, settings</b> — when you enter them</li>
+      <li><b>Text you keep</b> — the copied text, the chat (window) name, the program's name, the time, and a speaker you write. Only when you copy in a picked program and click "Keep". Other people's names in the copied text are stored with it</li>
+      <li><b>Program names for the "Keep" setting</b> — up to 10 programs you copied from lately (not what you copied)</li>
+      <li><b>Google login</b> — name, email, the Google account's identifier and, for a company account, its domain. When you log in. No password or login token is stored</li>
+      <li><b>Pro key</b> — including the email and order number in it. When you register a key</li>
+      <li><b>Cloud backup connection</b> (a Google refresh token) and a random number telling this PC apart — when you use cloud backup. The connection is encrypted with your Windows account</li>
+      <li><b>Log</b> — start and quit times, kinds and places of errors, and, when you copy or keep, the program's name and the length of the text. Never what your tasks and memos say</li>
+    </ul>
+    <p>The program checks whether the clipboard changed and which window is in front. It does not control other programs or read conversations you did not copy.</p>
+
+    <h3>2. Google account information</h3>
+    <ul>
+      <li><b>Login (optional)</b> — your name and email (openid email profile), used only to show the account logged in and to check the account for cloud backup.</li>
+      <li><b>Cloud backup (Pro, optional)</b> — only the app's own hidden folder in Google Drive (drive.appdata). Backups of tasks, memos and settings are stored with the PC's name (14 days per PC), and the one you choose is restored. Your other Drive files cannot be seen.</li>
+    </ul>
+    <p>MochiMate's use and transfer of information received from Google APIs adheres to the
+       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.
+       Google user data is not used for advertising, sold, or read by people, us included.</p>
+
+    <h3>3. Internet connections</h3>
+    <ul>
+      <li><b>New versions</b> — once a day the program visits the download page on GitHub. Tasks and memos are not sent, but GitHub may receive your IP address. Turn it off under Menu → Update (from 1.17: Menu → MochiMate → Update).</li>
+      <li><b>Google</b> — only for login and cloud backup.</li>
+    </ul>
+
+    <h3>4. What we receive</h3>
+    <p>If you email us, we receive your address and message, use them only to answer, and delete them within a year of finishing. To give a Pro key we may receive the email to write in it.
+       We do not give these to others, except where the law requires it. We are in Korea.</p>
+
+    <h3>5. Your rights and how to delete</h3>
+    <ul>
+      <li><b>On your PC</b> — delete the folder in 1. Logging out deletes the login and the cloud connection.</li>
+      <li><b>Google connection</b> — Google Account → Security → Third-party apps &amp; services: remove 모찌메이트.</li>
+      <li><b>Cloud backups</b> — Google Drive → Settings → Manage apps → 모찌메이트 → Delete hidden app data.</li>
+      <li><b>Your messages to us</b> — ask at the address below to see, correct or delete them, and we will without delay.</li>
+    </ul>
+
+    <h3>6. Contact</h3>
+    <p>MochiMate operator · <a href="mailto:gwer9325@gmail.com">gwer9325@gmail.com</a></p>
+
+    <h3>7. Changes</h3>
+    <p>Changes are announced on this page with their date. If this text and the Korean differ, please ask us.</p>
+  </article>
+
+  <article class="card" id="ja" lang="ja" style="font-family: 'Yu Gothic UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+    <h2>プライバシーポリシー（日本語）</h2>
+    <p class="muted">施行日：2026年12月3日</p>
+    <p>MochiMate 運営者（以下「運営者」）は、PC プログラム「MochiMate」（以下「本プログラム」）における個人情報を次のとおり取り扱います。
+       MochiMate に運営者のサーバーはありません。タスクとメモは、利用者の PC と、利用者がオンにした場合は利用者本人の Google ドライブにだけ保存され、運営者には送信されません。</p>
+
+    <h3>1. 利用者の PC に保存する情報</h3>
+    <p>「ドキュメント\MochiMate」フォルダー（1.14 より前から使っている PC は「ドキュメント\모찌메이트」）に保存します。</p>
+    <ul>
+      <li><b>タスク、メモ、設定</b> — 利用者が入力したとき</li>
+      <li><b>「保存」で記録した文</b> — コピーした内容、トークルーム（ウィンドウ）の名前、プログラム名、時刻、利用者が書いた発言者。指定したプログラムが手前にあるときにコピーし、利用者が「保存」を押した場合だけです。コピーした文にほかの人の名前が含まれる場合は、それも保存されます</li>
+      <li><b>「保存」の設定に使うプログラム名</b> — 最近コピーしたプログラムの名前を10個まで（コピーした内容は含みません）</li>
+      <li><b>Google ログイン情報</b> — 名前、メールアドレス、Google アカウントの識別子、会社のアカウントの場合は会社のドメイン。利用者がログインしたとき。パスワードとログイントークンは保存しません</li>
+      <li><b>プロキー</b> — キーに書かれたメールアドレスと注文番号を含みます。利用者がキーを登録したとき</li>
+      <li><b>クラウドバックアップの接続情報</b>（Google の更新トークン）と、この PC を区別する任意の番号 — クラウドバックアップを使うとき。接続情報は Windows のユーザーアカウントで暗号化します</li>
+      <li><b>実行記録</b> — 起動と終了の時刻、エラーの種類と位置、コピー・保存時のプログラム名と文字数。タスクとメモの内容は残しません</li>
+    </ul>
+    <p>本プログラムは、クリップボードが変わったかと、手前にあるウィンドウが何かを確認します。ほかのプログラムを操作したり、コピーしていない会話の内容を読んだりしません。</p>
+
+    <h3>2. Google アカウント情報の利用</h3>
+    <ul>
+      <li><b>ログイン（任意）</b> — Google から名前とメールアドレス（openid email profile）を受け取り、ログイン中のアカウントの表示と、クラウドバックアップのアカウント確認にだけ使います。</li>
+      <li><b>クラウドバックアップ（プロ、任意）</b> — Google ドライブのアプリ専用の非表示フォルダー（drive.appdata）にだけアクセスします。タスク・メモ・設定のバックアップを PC 名とともに保存し（PC ごとに14日分）、利用者が選んだバックアップを復元します。ドライブのほかのファイルは見られません。</li>
+    </ul>
+    <p>MochiMate が Google API から受け取った情報の利用とほかのアプリへの転送は、
+       <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定的使用の要件を含む）に従います。
+       Google のユーザーデータを広告に使ったり、販売したり、運営者などの人が閲覧したりしません。</p>
+
+    <h3>3. インターネット接続</h3>
+    <ul>
+      <li><b>新しいバージョンの確認</b> — 1日1回、GitHub にあるダウンロードページに接続します。タスクとメモは送りませんが、接続の際に IP アドレスなどが GitHub に伝わることがあります。「メニュー → アップデート」（1.17 からは「メニュー → MochiMate → アップデート」）でオフにできます。</li>
+      <li><b>Google</b> — ログインとクラウドバックアップを使うときだけ接続します。</li>
+    </ul>
+
+    <h3>4. 運営者が受け取る情報</h3>
+    <p>利用者がメールで問い合わせた場合、メールアドレスと内容を受け取り、返答のためにだけ使い、対応が終わってから1年以内に削除します。プロキーを渡す際に、キーに書くメールアドレスを受け取ることがあります。
+       第三者には提供しません（法令に基づく求めを除きます）。運営者は韓国にいます。</p>
+
+    <h3>5. 利用者の権利と削除の方法</h3>
+    <ul>
+      <li><b>PC の情報</b> — 1 のフォルダーを削除します。ログアウトすると、ログイン情報とクラウドの接続情報が削除されます。</li>
+      <li><b>Google との接続解除</b> — Google アカウント → セキュリティ → サードパーティ製のアプリとサービス から「모찌메이트」を削除します。</li>
+      <li><b>クラウドバックアップの削除</b> — Google ドライブ → 設定 → アプリの管理 → 「모찌메이트」 → 「アプリの非表示データを削除」。</li>
+      <li><b>問い合わせ内容の開示・訂正・削除</b> — 下記の連絡先に求めがあれば、遅滞なく対応します。</li>
+    </ul>
+
+    <h3>6. お問い合わせ</h3>
+    <p>MochiMate 運営者 · <a href="mailto:gwer9325@gmail.com">gwer9325@gmail.com</a></p>
+
+    <h3>7. 変更</h3>
+    <p>内容を変更するときは、このページに施行日とともにお知らせします。日本語訳と韓国語の内容が異なる場合は、お問い合わせください。</p>
   </article>
 
   <footer><a href="index.html">다운로드</a> · <a href="fonts.html">글꼴 라이선스</a></footer>
