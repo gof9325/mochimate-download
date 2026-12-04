@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide — MochiMate</title>
+<meta name="description" content="Tasks, Keep, memos, groups, routines and the calendar: what MochiMate does and how to use it.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="mochi.png">
+<link rel="stylesheet" href="style.css?v=f3a94f5b">
+<style>body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="mochi.png" alt=""><a href="en.html">MochiMate</a>
+    <nav><a href="guide-en.html" aria-current="page">Guide</a><a href="en.html#start">First start</a><details class="lang"><summary aria-label="Language: English" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="en">English</span><span class="code">EN</span></summary><div class="list"><a href="guide.html" lang="ko" hreflang="ko">한국어</a><a href="guide-en.html" lang="en" hreflang="en" aria-current="true">English</a><a href="guide-ja.html" lang="ja" hreflang="ja">日本語</a></div></details></nav>
+  </header>
+
+  <section class="card">
+    <h1 class="title">User guide</h1>
+    <p>To begin, <b>writing tasks</b> and <b>📥 Keep</b> are all you need. Look up the rest when you want it.</p>
+    <p class="toc"><a href="#todo">Today's tasks</a><a href="#keep">📥 Keep</a><a href="#memo">Memos</a><a href="#group">Groups</a><a href="#routine">Routines</a><a href="#calendar">Calendar</a><a href="#noday">Tasks without a date</a><a href="#search">Search</a><a href="#window">Window and display</a><a href="#login">Log in</a><a href="#backup">Saving and backup</a></p>
+    <p class="muted">The pictures show made-up examples. "Menu" is at the top right of the window; right-clicking an empty part of the window opens it too.<br>
+       The English text is a draft. If something reads oddly, please <a href="mailto:gof9325@naver.com">email us</a>.</p>
+  </section>
+
+  <section class="card" id="todo">
+    <h2>Today's tasks</h2>
+    <p>Type in the "Add a task" box at the bottom and press Enter: it becomes a task for today.</p>
+    <div class="guide">
+      <ul>
+        <li><b>Done</b> — click the circle and it turns into Mochi's face</li>
+        <li><b>Subtasks</b> — "+ Sub", which shows when the mouse is over a task</li>
+        <li><b>Edit</b> — double-click</li>
+        <li><b>Order</b> — press and hold, then drag up or down</li>
+        <li><b>Time</b> — right-click → "Set a time…". Typing 1430 is enough for 14:30; tasks with a time come first, in order</li>
+        <li><b>End date</b> — right-click → "End date". The task shows every day until then, until it is done</li>
+        <li><b>Other days</b> — ‹ › beside the date. If something was left undone, a button to bring it to today shows at the bottom</li>
+      </ul>
+      <img class="shot" src="guide-todo-en.png" width="400" height="438" alt="The task window with timed tasks and subtasks" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="keep">
+    <h2>📥 Keep</h2>
+    <p>Copy a request someone sent you in KakaoTalk and a button shows by the mouse. Only what you click is kept, in "Memos".</p>
+    <div class="guide">
+      <ul>
+        <li>Right-click a message in KakaoTalk → <b>"Copy"</b></li>
+        <li>Click one of <b>"Request · Report · Reference"</b> by the mouse</li>
+        <li>The chat's name and the time are kept with it. Don't need it? Click ✕ at the top right. Left alone, it goes away after a few seconds; either way nothing is kept</li>
+        <li>Change the labels — "Menu → Memos → Memo labels"</li>
+        <li>In programs other than KakaoTalk — "Menu → Memos → Keep button"</li>
+      </ul>
+      <div class="bubble" role="img" aria-label="The Keep button that shows by the mouse"><span>📥</span><b class="on">Request</b><b>Report</b><b>Reference</b><i>✕</i></div>
+    </div>
+  </section>
+
+  <section class="card" id="memo">
+    <h2>Memos</h2>
+    <p>What you keep gathers by day under "Memos" at the top left of the window.</p>
+    <div class="guide">
+      <ul>
+        <li>Click a memo to see all of it</li>
+        <li>Click a label at the top to see only that label</li>
+        <li><b>Make a task</b> — right-click a memo → "Make a task…"</li>
+        <li><b>Link to a task</b> — "Link a task". Click "chat · time" under the task to go to that memo</li>
+        <li>Copy several KakaoTalk messages together and who said them shows too</li>
+      </ul>
+      <img class="shot" src="guide-memo-en.png" width="400" height="358" alt="A list of memos with labels and chat names" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="group">
+    <h2>Groups</h2>
+    <p>Group tasks by client or project.</p>
+    <div class="guide">
+      <ul>
+        <li>Right-click a task → Group → <b>"New group…"</b></li>
+        <li>Add to it right away with "+ Task", which shows when the mouse is over the group's title</li>
+        <li>Click the title to fold it; double-click to rename it</li>
+        <li>With a <b>start date</b>, it shows every day from then on, with what is not done in it</li>
+        <li>After its <b>end date</b> it moves to "Menu → Group → Archive". Its tasks stay</li>
+      </ul>
+      <img class="shot" src="guide-group-en.png" width="400" height="356" alt="A group with dates, and a task linked to a memo" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="routine">
+    <h2>Routines</h2>
+    <p>Make what you repeat every day or every week a routine.</p>
+    <div class="guide">
+      <ul>
+        <li>In <b>"Menu → Routines → Add a routine"</b>, pick every day, weekdays, a day of the week or a day of the month</li>
+        <li>Name it, then type an item and press Enter. Type the next item, and press Esc when you are done</li>
+        <li>It shows at the top of the list only on its days</li>
+        <li>Done is kept for each day; missed days do not pile up</li>
+        <li>Right-click an item to change how it repeats or its dates</li>
+      </ul>
+      <img class="shot" src="guide-routine-en.png" width="400" height="380" alt="A morning routine that shows on weekdays" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="calendar">
+    <h2>Calendar</h2>
+    <p>Click "Calendar" at the top left of the window to see the whole month.</p>
+    <div class="guide">
+      <ul>
+        <li>The number is how many tasks are left that day</li>
+        <li>Mochi's face shows on days when everything is done</li>
+        <li>Click a date to go to that day's tasks</li>
+      </ul>
+      <img class="shot" src="guide-calendar-en.png" width="400" height="420" alt="A calendar with the number of tasks left and Mochi's faces" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="noday">
+    <h2>Tasks without a date</h2>
+    <p>Keep what you have not set a day for under "No date".</p>
+    <div class="guide">
+      <ul>
+        <li>Pick "No date" in <b>"Today ⌄"</b> at the right of the "Add a task" box</li>
+        <li>They show at the bottom of the list, whatever day you look at</li>
+        <li>Once it has a day: right-click → "Date"</li>
+      </ul>
+      <img class="shot" src="guide-noday-en.png" width="400" height="346" alt="No date, at the bottom of the list" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="search">
+    <h2>Search</h2>
+    <p>Click the magnifier or press <b>Ctrl+F</b>.</p>
+    <div>
+      <ul>
+        <li>It looks through the tasks and memos of every day</li>
+        <li>Click a result's date to go to that day; Esc closes it</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="window">
+    <h2>Window and display</h2>
+    <p>Make it fit your desktop.</p>
+    <div>
+      <ul>
+        <li><b>Move</b> — drag an empty part of the window</li>
+        <li><b>Fold</b> — the "Fold" button beside "Menu" leaves only the date line. To unfold, click "Open" in the same place</li>
+        <li><b>Size, Always on top</b> — "Menu → Display"</li>
+        <li><b>Themes and fonts</b> — "Menu → Display". The Cherry blossom theme and the three carried fonts (HEEJOY, Mona12, Cafe24 OnePrettyNight; Korean fonts) are all free</li>
+        <li><b>Language</b>, <b>Open when Windows starts</b> — "Menu → MochiMate"</li>
+        <li><b>Updates</b> — when a new version is out, it asks, then updates. To check now: "Menu → MochiMate → Update → Check now"</li>
+        <li><b>Version, home page</b> — "Menu → MochiMate → About MochiMate"</li>
+        <li><b>When something goes wrong</b> — "Menu → MochiMate → Report a problem…". It shows what it would send first, then copies it for an email. No tasks, memos or copied text go in it</li>
+        <li><b>Support the developer</b> (optional) — "Menu → MochiMate → ☕ Support the developer" opens a Ko-fi page, where you can pay by card or PayPal. Every feature of MochiMate is free either way</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="login">
+    <h2>Log in</h2>
+    <p>Every feature of MochiMate is free to use without logging in.</p>
+    <div>
+      <ul>
+        <li><b>Log in (optional)</b> — "Log in" at the top right of the window. Log in with a Google account and your name shows at the top of the window</li>
+        <li><b>Log out</b> — "Menu → Account → Log out"</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="backup">
+    <h2>Saving and backup</h2>
+    <p>Your tasks and memos are saved on your PC and never sent to a server of ours.</p>
+    <div>
+      <ul>
+        <li>A backup is made on the PC once a day, and the last 14 days are kept</li>
+        <li>To go back — <b>"Menu → Backup → Restore"</b></li>
+        <li><b>☁️ Cloud backup</b> (optional) — log in with Google, then "Menu → Backup → ☁️ Turn on cloud backup…". It backs up to a hidden folder of your own Google Drive whenever something changes, and a new PC can bring it in once you log in there. It does not keep several PCs in sync</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card hero">
+    <h2>Ready to try it?</h2>
+    <p>No installation: it runs right away.</p>
+    <a class="download" href="https://github.com/gof9325/mochimate-download/releases/latest/download/MochiMate.exe">Free download for Windows</a>
+    <p class="under"><a href="en.html#start">See a blue warning?</a></p>
+  </section>
+
+  <footer><a href="en.html">Download</a> · <a href="privacy.html#en">Privacy policy</a> · <a href="fonts.html">Font licenses</a></footer>
+</div>
+<script src="lang.js?v=ad3e61c7" defer></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方ガイド — MochiMate</title>
+<meta name="description" content="タスク、保存、メモ、グループ、ルーティン、カレンダーまで。MochiMate の機能と使い方。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="mochi.png">
+<link rel="stylesheet" href="style.css?v=f3a94f5b">
+<style>body { font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="mochi.png" alt=""><a href="ja.html">MochiMate</a>
+    <nav><a href="guide-ja.html" aria-current="page">ガイド</a><a href="ja.html#start">はじめて開くとき</a><details class="lang"><summary aria-label="Language: 日本語" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="ja">日本語</span><span class="code">JA</span></summary><div class="list"><a href="guide.html" lang="ko" hreflang="ko">한국어</a><a href="guide-en.html" lang="en" hreflang="en">English</a><a href="guide-ja.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></div></details></nav>
+  </header>
+
+  <section class="card">
+    <h1 class="title">使い方ガイド</h1>
+    <p>はじめは<b>タスクを書く</b>ことと<b>📥 保存</b>だけ知っていれば十分です。ほかは必要なときに見てください。</p>
+    <p class="toc"><a href="#todo">今日のタスク</a><a href="#keep">📥 保存</a><a href="#memo">メモ</a><a href="#group">グループ</a><a href="#routine">ルーティン</a><a href="#calendar">カレンダー</a><a href="#noday">日付なしのタスク</a><a href="#search">検索</a><a href="#window">ウィンドウと画面</a><a href="#login">ログイン</a><a href="#backup">保存とバックアップ</a></p>
+    <p class="muted">画面の内容は例です。「メニュー」はウィンドウの右上にあり、ウィンドウの空いたところを右クリックしても開きます。<br>
+       日本語の文章は下書きです。おかしなところがあれば<a href="mailto:gof9325@naver.com">メール</a>でお知らせください。</p>
+  </section>
+
+  <section class="card" id="todo">
+    <h2>今日のタスク</h2>
+    <p>下の「タスクを追加」欄に書いて Enter を押すと、今日のタスクになります。</p>
+    <div class="guide">
+      <ul>
+        <li><b>完了</b> — 丸を押すとおもちの顔に変わります</li>
+        <li><b>サブタスク</b> — タスクにマウスを乗せると出る「+ 追加」</li>
+        <li><b>直す</b> — ダブルクリック</li>
+        <li><b>順番</b> — 少し押したまま上下にドラッグ</li>
+        <li><b>時刻</b> — 右クリック →「時刻を決める…」。1430 と打つだけで 14:30 になり、時刻順に並びます</li>
+        <li><b>終了日</b> — 右クリック →「終了日」。終わるまで、その日まで毎日出ます</li>
+        <li><b>ほかの日</b> — 日付の横の ‹ ›。やり残しがあると、下に今日へ持ってくるボタンが出ます</li>
+      </ul>
+      <img class="shot" src="guide-todo-ja.png" width="400" height="438" alt="時刻つきのタスクとサブタスクが見えるタスクのウィンドウ" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="keep">
+    <h2>📥 保存</h2>
+    <p>LINE で届いた依頼をコピーすると、マウスの横にボタンが出ます。押したものだけが「メモ」に残ります。</p>
+    <div class="guide">
+      <ul>
+        <li>LINE のメッセージを右クリック →<b>「コピー」</b></li>
+        <li>マウスの横に出た<b>「依頼・報告・参考」</b>のどれかを押します</li>
+        <li>トークの名前と時刻もいっしょに残ります。いらなければ右上の ✕ で閉じます。そのままでも数秒で消え、どちらも記録しません</li>
+        <li>分類を変える —「メニュー → メモ → メモの分類」</li>
+        <li>LINE 以外のプログラムでも —「メニュー → メモ → 保存ボタン」</li>
+      </ul>
+      <div class="bubble" role="img" aria-label="マウスの横に出る保存ボタン"><span>📥</span><b class="on">依頼</b><b>報告</b><b>参考</b><i>✕</i></div>
+    </div>
+  </section>
+
+  <section class="card" id="memo">
+    <h2>メモ</h2>
+    <p>保存した文は、ウィンドウ左上の「メモ」に日付ごとに集まります。</p>
+    <div class="guide">
+      <ul>
+        <li>メモを押すと全文が広がります</li>
+        <li>上の分類を押すと、その分類だけが見えます</li>
+        <li><b>タスクにする</b> — メモを右クリック →「タスクを作成…」</li>
+        <li><b>タスクとリンク</b> —「タスクをリンク」。タスクの下の「トーク・時刻」を押すと、そのメモへ移ります</li>
+      </ul>
+      <img class="shot" src="guide-memo-ja.png" width="400" height="358" alt="分類とトーク名のついたメモの一覧" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="group">
+    <h2>グループ</h2>
+    <p>取引先やプロジェクトごとにタスクをまとめます。</p>
+    <div class="guide">
+      <ul>
+        <li>タスクを右クリック → グループ →<b>「新しいグループ…」</b></li>
+        <li>グループの題にマウスを乗せると出る「+ タスク」ですぐ追加</li>
+        <li>題を押すとたたまれ、ダブルクリックで名前を変えます</li>
+        <li><b>開始日</b>を決めると、その日から終わっていないタスクといっしょに毎日出ます</li>
+        <li><b>終了日</b>が過ぎると「メニュー → グループ → 記録」に移ります。タスクはそのまま残ります</li>
+      </ul>
+      <img class="shot" src="guide-group-ja.png" width="400" height="356" alt="期間のあるグループと、メモにリンクしたタスク" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="routine">
+    <h2>ルーティン</h2>
+    <p>毎日や曜日ごとにくり返すことはルーティンにします。</p>
+    <div class="guide">
+      <ul>
+        <li><b>「メニュー → ルーティン → ルーティンを追加」</b>で、毎日・平日・毎週・毎月を選びます</li>
+        <li>名前を決めたら項目を書いて Enter。続けて次の項目を書き、Esc で終わります</li>
+        <li>当てはまる日だけ、リストのいちばん上に出ます</li>
+        <li>完了は日ごとに残り、できなかった日はたまりません</li>
+        <li>くり返しや期間は、項目を右クリックして変えます</li>
+      </ul>
+      <img class="shot" src="guide-routine-ja.png" width="400" height="380" alt="平日ごとに出る朝のルーティン" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="calendar">
+    <h2>カレンダー</h2>
+    <p>ウィンドウ左上の「カレンダー」を押すと、ひと月が一目で見えます。</p>
+    <div class="guide">
+      <ul>
+        <li>数字はその日に残っているタスクの数です</li>
+        <li>全部終わった日にはおもちの顔が出ます</li>
+        <li>日付を押すと、その日のタスクへ移ります</li>
+      </ul>
+      <img class="shot" src="guide-calendar-ja.png" width="400" height="420" alt="残りのタスク数とおもちの顔が出るカレンダー" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="noday">
+    <h2>日付なしのタスク</h2>
+    <p>いつやるか決めていないことは「日付なし」に置いておきましょう。</p>
+    <div class="guide">
+      <ul>
+        <li>「タスクを追加」欄の右の<b>「今日 ⌄」</b>で「日付なし」を選びます</li>
+        <li>どの日を見ても、リストの下に出ます</li>
+        <li>日付が決まったら 右クリック →「日付」</li>
+      </ul>
+      <img class="shot" src="guide-noday-ja.png" width="400" height="346" alt="リストの下の日付なし" loading="lazy">
+    </div>
+  </section>
+
+  <section class="card" id="search">
+    <h2>検索</h2>
+    <p>虫めがねを押すか、<b>Ctrl+F</b> を押します。</p>
+    <div>
+      <ul>
+        <li>すべての日のタスクとメモから探します</li>
+        <li>結果の日付を押すとその日へ移り、Esc で閉じます</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="window">
+    <h2>ウィンドウと画面</h2>
+    <p>自分のデスクトップに合わせて変えられます。</p>
+    <div>
+      <ul>
+        <li><b>動かす</b> — ウィンドウの空いたところをドラッグ</li>
+        <li><b>たたむ</b> —「メニュー」の横の「たたむ」を押すと日付の行だけが残ります。戻すときは同じ場所の「ひらく」</li>
+        <li><b>大きさ、常に手前に表示</b> —「メニュー → 画面」</li>
+        <li><b>テーマとフォント</b> —「メニュー → 画面」。桜テーマとフォント Mona12 も、すべて無料です</li>
+        <li><b>言語</b>、<b>Windows の起動時に開く</b> —「メニュー → MochiMate」</li>
+        <li><b>アップデート</b> — 新しい版が出ると、たずねてから入れ替えます。すぐ確かめるには「メニュー → MochiMate → アップデート → 今すぐ確認」</li>
+        <li><b>バージョン、ホームページ</b> —「メニュー → MochiMate → MochiMate について」</li>
+        <li><b>困ったとき</b> —「メニュー → MochiMate → 問題を送る…」。送る内容を先に見せてから、コピーしてメールで送ります。タスク、メモ、コピーした文は入りません</li>
+        <li><b>開発者を応援する</b>（任意）—「メニュー → MochiMate → ☕ 開発者を応援する」で Ko-fi のページが開きます。カードや PayPal で支払えます。応援してもしなくても、MochiMate の機能はすべて無料です</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="login">
+    <h2>ログイン</h2>
+    <p>MochiMate のすべての機能は、ログインしなくても無料で使えます。</p>
+    <div>
+      <ul>
+        <li><b>ログイン（任意）</b> — ウィンドウ右上の「ログイン」。Google アカウントでログインすると、ウィンドウの上に名前が出ます</li>
+        <li><b>ログアウト</b> —「メニュー → アカウント → ログアウト」</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card" id="backup">
+    <h2>保存とバックアップ</h2>
+    <p>タスクとメモは自分の PC に保存され、運営者のサーバーには送りません。</p>
+    <div>
+      <ul>
+        <li>1日1回 PC の中に自動でバックアップし、最近の14日分を残します</li>
+        <li>元に戻す —<b>「メニュー → バックアップ → 復元」</b></li>
+        <li><b>☁️ クラウドバックアップ</b>（任意）— Google でログインしてから「メニュー → バックアップ → ☁️ クラウドバックアップをオンにする…」。自分の Google ドライブの隠しフォルダーに、変わるたびにバックアップします。新しい PC でログインすると取り込めます。複数の PC をリアルタイムで同期はしません</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card hero">
+    <h2>さっそく使ってみましょう</h2>
+    <p>インストールなしで、すぐに開きます。</p>
+    <a class="download" href="https://github.com/gof9325/mochimate-download/releases/latest/download/MochiMate.exe">Windows 版を無料ダウンロード</a>
+    <p class="under"><a href="ja.html#start">青い警告が出たら？</a></p>
+  </section>
+
+  <footer><a href="ja.html">ダウンロード</a> · <a href="privacy.html#ja">プライバシーポリシー</a> · <a href="fonts.html">フォントのライセンス</a></footer>
+</div>
+<script src="lang.js?v=ad3e61c7" defer></script>
+</body>
+</html>
