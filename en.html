@@ -7,14 +7,14 @@
 <meta name="description" content="A small window for tasks and memos in a corner of your desktop. Your data stays on your PC.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="mochi.png">
-<link rel="stylesheet" href="style.css?v=38f3ee1b">
+<link rel="stylesheet" href="style.css?v=f3a94f5b">
 <style>body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }</style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <img src="mochi.png" alt=""><a href="en.html">MochiMate</a>
-    <nav><a href="#start">First start</a><details class="lang"><summary aria-label="Language: English" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="en">English</span><span class="code">EN</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en" aria-current="true">English</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a></div></details></nav>
+    <nav><a href="#start">First start</a><a href="#mac-start">Mac</a><details class="lang"><summary aria-label="Language: English" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="en">English</span><span class="code">EN</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en" aria-current="true">English</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a></div></details></nav>
   </header>
 
   <section class="card hero">
@@ -66,6 +66,35 @@
     <p class="muted">If the browser says the file "isn't commonly downloaded", choose "…" → Keep in the list of downloads; the words differ between browsers.
        If your company's PC blocks it, please ask your IT staff.<br>
        Tasks and memos are saved in Documents\MochiMate. To stop using it, delete the exe and this folder.</p>
+  </section>
+
+  <section class="card" id="mac-start">
+    <h2>First start on a Mac</h2>
+    <p>The Mac version is not notarized by Apple yet, so the Mac stops it the first time. Allow it once as below and it opens
+       straight away after that. Open it only if you downloaded it from this page.</p>
+    <p class="muted">Which one? Apple menu → About This Mac: a <b>Chip</b> such as Apple M1 or M2 is Apple silicon; a <b>Processor</b> by Intel is Intel.</p>
+    <ol class="steps">
+      <li><p>Double-click the downloaded zip and move <b>모찌메이트</b> (MochiMate) into <b>Applications</b>.</p></li>
+      <li>
+        <p>Double-click it. A window like this shows: click <b>Done</b> (not Move to Trash).</p>
+        <div class="macos" aria-hidden="true">
+          <div class="mac-title">"모찌메이트" Not Opened</div>
+          <div class="mac-text">Apple could not verify "모찌메이트" is free of malware that may harm your Mac or compromise your privacy.</div>
+          <span class="mac-btn blue ss-mark">Done</span><span class="mac-btn">Move to Trash</span>
+        </div>
+      </li>
+      <li>
+        <p>Open the Apple menu → <b>System Settings</b> → <b>Privacy &amp; Security</b> and scroll down. Next to the line saying it was blocked, click <b>Open Anyway</b>.</p>
+        <div class="macos row" aria-hidden="true">
+          <span class="mac-text">"모찌메이트" was blocked to protect your Mac.</span><span class="mac-btn ss-mark">Open Anyway</span>
+        </div>
+      </li>
+      <li><p>Click <b>Open Anyway</b> once more and enter your Mac password. <b>From then on it opens without asking.</b></p></li>
+      <li><p>When it asks for Accessibility, click <b>Open System Settings</b> and switch MochiMate on: the KakaoTalk chat name is then kept with what you copy. Copying works without it too.</p></li>
+    </ol>
+    <p class="muted">On macOS 14 or earlier, right-click it → Open → Open instead of steps 3 and 4. If your company's Mac blocks it, please ask your IT staff.<br>
+       The Mac version does not update itself: download the new one here and replace the app in Applications (steps 2–4 once more).
+       Tasks and memos stay in Documents/MochiMate.</p>
   </section>
 
   <footer><a href="privacy.html#en">Privacy policy</a> · <a href="fonts.html">Font licenses</a> · <a href="mailto:gof9325@naver.com">Contact</a></footer>

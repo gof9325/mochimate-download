@@ -7,14 +7,14 @@
 <meta name="description" content="デスクトップのすみに置く、小さなタスクとメモのウィンドウ。データは自分の PC に保存。">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="mochi.png">
-<link rel="stylesheet" href="style.css?v=38f3ee1b">
+<link rel="stylesheet" href="style.css?v=f3a94f5b">
 <style>body { font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }</style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <img src="mochi.png" alt=""><a href="ja.html">MochiMate</a>
-    <nav><a href="#start">はじめて開くとき</a><details class="lang"><summary aria-label="Language: 日本語" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="ja">日本語</span><span class="code">JA</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en">English</a><a href="ja.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></div></details></nav>
+    <nav><a href="#start">はじめて開くとき</a><a href="#mac-start">Mac</a><details class="lang"><summary aria-label="Language: 日本語" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="ja">日本語</span><span class="code">JA</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en">English</a><a href="ja.html" lang="ja" hreflang="ja" aria-current="true">日本語</a></div></details></nav>
   </header>
 
   <section class="card hero">
@@ -66,6 +66,35 @@
     <p class="muted">ブラウザーが「一般的にダウンロードされていません」と表示したら、ダウンロード一覧の「…」→「保存」→「保持する」を選びます。表示はブラウザーによって異なります。
        会社の PC で開けないときは、会社のシステム担当者に相談してください。<br>
        タスクとメモは「ドキュメント\MochiMate」に保存されます。使うのをやめるときは、exe とこのフォルダーを削除してください。</p>
+  </section>
+
+  <section class="card" id="mac-start">
+    <h2>Mac ではじめて開くとき</h2>
+    <p>Mac 版はまだ Apple の「公証」を受けていないため、最初の1回だけ Mac が開くのを止めます。下のように1回許可すれば、次からはすぐ開きます。
+       ダウンロード元がこのページであることを確かめてから開いてください。</p>
+    <p class="muted">どちらを選ぶ？ 画面左上のアップルメニュー →「この Mac について」で<b>チップ</b>が Apple M1、M2… なら Apple シリコン、<b>プロセッサ</b>が Intel なら Intel です。</p>
+    <ol class="steps">
+      <li><p>ダウンロードした zip をダブルクリックして展開し、出てきた <b>「모찌메이트」</b>(MochiMate) を<b>アプリケーション</b>フォルダーに移します。</p></li>
+      <li>
+        <p>ダブルクリックすると、次のような画面が出ます。<b>「完了」</b>を押します(「ゴミ箱に入れる」は押さないでください)。</p>
+        <div class="macos" aria-hidden="true">
+          <div class="mac-title">"모찌메이트"は開かれませんでした</div>
+          <div class="mac-text">Apple は、"모찌메이트"に Mac に損害を与えたりプライバシーを侵害したりするマルウェアが含まれていないことを検証できませんでした。</div>
+          <span class="mac-btn blue ss-mark">完了</span><span class="mac-btn">ゴミ箱に入れる</span>
+        </div>
+      </li>
+      <li>
+        <p>アップルメニュー →<b>システム設定</b>→<b>プライバシーとセキュリティ</b>を開いて下までスクロールし、ブロックされたという行の横の<b>「このまま開く」</b>を押します。</p>
+        <div class="macos row" aria-hidden="true">
+          <span class="mac-text">"모찌메이트"は Mac を保護するためにブロックされました。</span><span class="mac-btn ss-mark">このまま開く</span>
+        </div>
+      </li>
+      <li><p>もう一度<b>「このまま開く」</b>を押して Mac のパスワードを入れると開きます。<b>次からは確認なしで開きます。</b></p></li>
+      <li><p>「アクセシビリティ」の許可を求められたら<b>「システム設定を開く」</b>を押して MochiMate をオンにします。カカオトークのトーク名も一緒に残ります。オンにしなくても保存はできます。</p></li>
+    </ol>
+    <p class="muted">macOS 14 以前では、手順 3・4 の代わりに右クリック →「開く」→「開く」で開けます。会社の Mac で開けないときは、会社のシステム担当者に相談してください。<br>
+       Mac 版は自動でアップデートしません。新しい版はこのページから再度ダウンロードして、アプリケーションフォルダーのものと入れ替えてください(手順 2〜4 をもう一度)。
+       タスクとメモは「書類/MochiMate」にそのまま残ります。</p>
   </section>
 
   <footer><a href="privacy.html#ja">プライバシーポリシー</a> · <a href="fonts.html">フォントのライセンス</a> · <a href="mailto:gof9325@naver.com">お問い合わせ</a></footer>

@@ -64,6 +64,19 @@ ol.steps p { margin: 0 0 8px; }
 .ss-buttons { display: flex; justify-content: flex-end; gap: 8px; }
 .ss-btn { border: 1px solid rgba(255,255,255,.75); padding: 3px 18px; }
 .ss-mark { outline: 3px solid #ffcf3f; outline-offset: 3px; border-radius: 2px; }
+/* Mac: the second pair of buttons, lighter, and a drawn (not screenshotted) macOS alert and settings row. */
+.download.mac { background: #fff; color: var(--frame); border: 2px solid var(--frame); padding: 9px 22px; font-size: 15px; margin: 14px 4px 0; }
+.download.mac:hover { background: var(--soft); }
+.macos { background: #ececec; color: #1d1d1f; border-radius: 12px; padding: 18px 20px 14px; max-width: 300px; font-size: 13px; line-height: 1.5;
+  text-align: center; box-shadow: 0 6px 24px rgba(0,0,0,.18); font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; }
+.macos .mac-title { font-weight: 700; margin-bottom: 6px; }
+.macos .mac-text { color: #444; margin-bottom: 12px; }
+.macos .mac-btn { display: block; background: #fff; border-radius: 6px; padding: 4px 0; margin-top: 6px; }
+.macos .mac-btn.blue { background: #0a84ff; color: #fff; }
+.macos.row { max-width: 460px; text-align: left; display: flex; align-items: center; gap: 12px; border-radius: 8px; box-shadow: none; }
+.macos.row .mac-text { margin: 0; flex: 1; }
+.macos.row .mac-btn { margin: 0; padding: 3px 12px; white-space: nowrap; }
+.macos .ss-mark { outline-offset: 2px; }
 /* 사용 가이드: what it does beside a capture of it (drawn at twice the size it is shown). */
 .title { font-size: 26px; margin: 0 0 6px; }
 nav a[aria-current="page"] { color: var(--ink); font-weight: 700; }

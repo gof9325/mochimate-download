@@ -7,13 +7,13 @@
 <meta name="description" content="바탕화면 한쪽에 떠 있는 오늘 할 일 창. 카톡에서 복사한 업무 요청을 한 번에 메모로 담아요. 데이터는 내 PC에 저장.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="mochi.png">
-<link rel="stylesheet" href="style.css?v=38f3ee1b">
+<link rel="stylesheet" href="style.css?v=f3a94f5b">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <img src="mochi.png" alt=""><a href="index.html">모찌메이트</a>
-    <nav><a href="guide.html">가이드</a><a href="#start">처음 실행</a><a href="notes.html">패치노트</a><details class="lang"><summary aria-label="Language: 한국어" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="ko">한국어</span><span class="code">KO</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="en.html" lang="en" hreflang="en">English</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a></div></details></nav>
+    <nav><a href="guide.html">가이드</a><a href="#start">처음 실행</a><a href="#mac-start">Mac</a><a href="notes.html">패치노트</a><details class="lang"><summary aria-label="Language: 한국어" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="ko">한국어</span><span class="code">KO</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="en.html" lang="en" hreflang="en">English</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a></div></details></nav>
   </header>
 
   <section class="card hero">
@@ -24,8 +24,9 @@
     <!-- Always the newest release's asset of this exact name; keep the name ASCII. -->
     <a class="download" href="https://github.com/gof9325/mochimate-download/releases/latest/download/MochiMate.exe">Windows용 무료 다운로드</a>
     <!-- On a release: this version and date, and a new entry on top of notes.html. -->
-    <p class="under"><b>현재 버전 1.31.0</b> (2026년 12월 4일) · <a href="notes.html">뭐가 바뀌었나요?</a></p>
+    <p class="under"><b>현재 버전 1.31.2</b> (2026년 12월 4일) · <a href="notes.html">뭐가 바뀌었나요?</a></p>
     <p class="under">약 29MB · 설치 없이 바로 실행 · <a href="#start">파란 경고창이 뜨면?</a></p>
+    <!-- Mac: the release tagged 「mac」 (never 「latest」, which is the exe's), replaced by `node tools/release.mjs mac`. -->
   </section>
 
   <section class="card">
@@ -42,7 +43,7 @@
       <li><b>테마와 글꼴</b> — 벚꽃 테마와 글꼴 3종(히조이체, 모나12, 카페24 고운밤)까지 모두 무료</li>
       <li><b>☁️ 클라우드 백업</b> (선택) — 켜면 할 일·루틴·메모·설정과 PC 이름을 내 Google 드라이브의 앱 전용 숨김 폴더에 자동 백업하고, 새 PC에서 가져올 수 있어요</li>
       <li><b>언어</b> — 한국어, English, 日本語 (영어와 일본어는 초안이에요)</li>
-      <li><b>업데이트</b> — 하루 한 번 GitHub에서 새 버전이 있는지 확인하고, 있으면 물어본 뒤 바꿔요. 할 일과 메모는 보내지 않고, 메뉴에서 끌 수 있어요</li>
+      <li><b>업데이트</b> (Windows) — 하루 한 번 GitHub에서 새 버전이 있는지 확인하고, 있으면 물어본 뒤 바꿔요. 할 일과 메모는 보내지 않고, 메뉴에서 끌 수 있어요</li>
       <li><b>로그인은 선택</b> — Google 계정으로 로그인하면 창 위에 이름이 나와요</li>
     </ul>
     <p><a href="guide.html">화면과 함께 자세히 보기 — 사용 가이드 →</a></p>
@@ -85,6 +86,44 @@
        할 일과 메모는 「문서\MochiMate」 폴더(전부터 쓰던 PC는 「문서\모찌메이트」)에 저장돼요. exe 파일은 바탕화면이나 원하는 폴더 어디에 두어도 괜찮아요.</p>
   </section>
 
+
+  <section class="card" id="mac-start">
+    <h2>Mac에서 처음 열 때</h2>
+    <p>Mac용은 아직 Apple 「공증」을 받지 않아서, 처음 한 번은 Mac이 여는 것을 막아요. 아래처럼 한 번만 허용하면 다음부터는 바로 열려요.
+       바이러스가 아니고, 할 일과 메모는 운영자에게 전송되지 않아요.</p>
+    <p class="muted">어느 것을 받나요? 화면 왼쪽 위 사과(Apple) 메뉴 → 「이 Mac에 관하여」에서 <b>칩</b>이 Apple M1, M2…이면 「Apple 실리콘」, <b>프로세서</b>가 Intel이면 「Intel」이에요.</p>
+
+    <ol class="steps">
+      <li>
+        <p>받은 zip 파일을 두 번 클릭해 풀고, 나온 <b>「모찌메이트」</b>를 <b>응용 프로그램</b> 폴더로 옮겨요.</p>
+      </li>
+      <li>
+        <p>모찌메이트를 두 번 클릭하면 아래와 비슷한 창이 떠요. <b>「완료」</b>를 눌러요. (「휴지통으로 이동」은 누르지 마세요.)</p>
+        <div class="macos" aria-hidden="true">
+          <div class="mac-title">'모찌메이트'이(가) 열리지 않음</div>
+          <div class="mac-text">Apple은 '모찌메이트'에 Mac을 손상시키거나 개인 정보를 침해할 수 있는 악성 코드가 없음을 확인할 수 없습니다.</div>
+          <span class="mac-btn blue ss-mark">완료</span><span class="mac-btn">휴지통으로 이동</span>
+        </div>
+      </li>
+      <li>
+        <p>화면 왼쪽 위 사과(Apple) 메뉴 → <b>시스템 설정</b> → <b>개인정보 보호 및 보안</b>을 열고 맨 아래쪽으로 내려요. 모찌메이트가 차단되었다는 줄 옆의 <b>「그래도 열기」</b>를 눌러요.</p>
+        <div class="macos row" aria-hidden="true">
+          <span class="mac-text">Mac을 보호하기 위해 '모찌메이트'이(가) 차단되었습니다.</span><span class="mac-btn ss-mark">그래도 열기</span>
+        </div>
+      </li>
+      <li>
+        <p>다시 묻는 창에서 <b>「그래도 열기」</b>를 누르고 Mac 암호를 넣으면 모찌메이트가 열려요. <b>다음부터는 묻지 않고 바로 열려요.</b></p>
+      </li>
+      <li>
+        <p>「손쉬운 사용」 권한을 물으면 <b>「시스템 설정 열기」</b>를 누르고 모찌메이트를 켜요. 카톡에서 담을 때 대화방 이름이 함께 남아요. 켜지 않아도 담기는 돼요.</p>
+      </li>
+    </ol>
+
+    <p class="muted">macOS 14 이하에서는 3·4번 대신 모찌메이트를 <b>우클릭 → 「열기」 → 「열기」</b>로 열 수 있어요.
+       회사 Mac에서 아예 열 수 없게 막혀 있으면 회사 전산 담당자에게 문의해 주세요.<br>
+       Mac용은 스스로 업데이트하지 않아요. 새 버전은 이 페이지에서 다시 받아 응용 프로그램 폴더의 모찌메이트와 바꾸면 돼요(처음 열 때는 위 2~4번을 한 번 더).
+       할 일과 메모는 「문서/MochiMate」 폴더(전부터 쓰던 Mac은 「문서/모찌메이트」)에 있어서 그대로 남아요.</p>
+  </section>
 
   <footer><a href="privacy.html">개인정보처리방침</a> · <a href="fonts.html">글꼴 라이선스</a></footer>
 </div>
