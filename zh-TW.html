@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MochiMate — 桌面一角的今日待辦</title>
+<meta name="description" content="放在桌面一角的待辦與備忘小視窗。資料只存在你的電腦。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="mochi.png">
+<link rel="stylesheet" href="style.css?v=4801b118">
+<style>body { font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; }</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="mochi.png" alt=""><a href="zh-TW.html">MochiMate</a>
+    <nav><a href="guide-en.html">使用指南（英文）</a><a href="#start">第一次開啟</a><details class="lang"><summary aria-label="Language: 繁體中文" title="Language"><svg class="globe" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span class="full" lang="zh-Hant-TW">繁體中文</span><span class="code">TW</span></summary><div class="list"><a href="index.html" lang="ko" hreflang="ko">한국어</a><a href="en.html" lang="en" hreflang="en">English</a><a href="ja.html" lang="ja" hreflang="ja">日本語</a><a href="zh-TW.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW" aria-current="true">繁體中文</a></div></details></nav>
+  </header>
+
+  <section class="card hero">
+    <img src="mochi.png" alt="">
+    <h1>桌面一角的今日待辦</h1>
+    <p>可以固定在最上層的待辦與備忘小視窗。<br>
+       複製文字後，按一下就能存成備忘。</p>
+    <!-- The newest release's asset, as on index.html. -->
+    <a class="download" href="https://github.com/gof9325/mochimate-download/releases/latest/download/MochiMate.exe">免費下載 Windows 版</a>
+    <!-- The Mac one, until the mac release has its zips (user request 2026-12-06): shown beside it, in development, not a link. -->
+    <span class="download soon" aria-disabled="true" title="Mac 版還在開發中">Mac 版<small>開發中</small></span>
+    <p class="under"><b>版本 1.32.5</b>（2026 年 12 月 4 日）</p>
+    <p class="under">約 29 MB · 免安裝 · <a href="#start">出現藍色警告？</a></p>
+    <p class="under">中文翻譯是草稿。如果有不通順的地方，歡迎<a href="mailto:gof9325@naver.com">寫信告訴我們</a>。</p>
+  </section>
+
+  <section class="card">
+    <h2>可以做什麼</h2>
+    <ul>
+      <li><b>今日待辦</b> — 依日期整理待辦、子待辦、群組、結束日期，還能把沒做完的帶到今天</li>
+      <li><b>例行</b> — 每天、平日、每週某天或每月某天重複的事。會出現在該出現的日子，並記錄每天是否完成</li>
+      <li><b>群組</b> — 依客戶或專案整理待辦，可設定開始與結束日期。結束的群組會移到「紀錄」</li>
+      <li><b>行事曆</b> — 一眼看完整個月的待辦，點日期就能前往那一天</li>
+      <li><b>無日期的待辦</b> — 還沒決定哪天做的事，集中放在一個地方</li>
+      <li><b>領域</b> — 用「工作」「個人」等領域分開檢視待辦、備忘和例行，也可以自己新增領域</li>
+      <li><b>搜尋</b> — 搜尋所有日期的待辦和備忘</li>
+      <li><b>📥 收集</b> — 在 LINE（或你選擇的程式）中複製時，只有你按下的內容會連同聊天室名稱和時間存成備忘。也可以直接寫備忘</li>
+      <li><b>存在你的電腦</b> — 我們沒有伺服器。待辦和備忘存在這台電腦的「文件\MochiMate」，每天在電腦上自動備份一次</li>
+      <li><b>主題</b> — 櫻花、魯道夫等主題全部免費</li>
+      <li><b>☁️ 雲端備份</b>（選用）— 開啟後，待辦、例行、備忘、設定和電腦名稱會備份到你自己 Google 雲端硬碟的隱藏應用程式資料夾，換新電腦也能帶入</li>
+      <li><b>語言</b> — 한국어、English、日本語、繁體中文（英文、日文和中文是草稿）。選單 → MochiMate → 語言</li>
+      <li><b>更新</b>（Windows）— 每天到 GitHub 檢查一次新版本，更新前會先詢問。不會傳送待辦或備忘，也可以在選單中關閉</li>
+      <li><b>登入是選用的</b> — 用 Google 帳號登入後，你的名字會顯示在視窗上方</li>
+    </ul>
+    <p><a href="guide-en.html">看圖了解 — 使用指南（英文）→</a></p>
+  </section>
+
+  <section class="card" id="start">
+    <h2>第一次開啟</h2>
+    <p>MochiMate 是<b>一個 exe 檔</b>。目前還沒有 Microsoft 程式碼簽章，所以第一次開啟時 Windows 可能會顯示藍色警告。
+       請只開啟從這個頁面下載的檔案。</p>
+    <ol class="steps">
+      <li><p>按兩下下載的 <b>MochiMate.exe</b>。</p></li>
+      <li>
+        <p>如果出現「Windows 已保護您的電腦」，請按 <b>其他資訊</b>。</p>
+        <div class="smartscreen" aria-hidden="true">
+          <div class="ss-title">Windows 已保護您的電腦</div>
+          <div class="ss-text">Microsoft Defender SmartScreen 已防止某個無法辨識的應用程式啟動。執行此應用程式可能會讓您的電腦處於危險之中。</div>
+          <div class="ss-link"><span class="ss-mark">其他資訊</span></div>
+          <div class="ss-buttons"><span class="ss-btn">不要執行</span></div>
+        </div>
+      </li>
+      <li>
+        <p>確認應用程式是 MochiMate.exe 後，按 <b>仍要執行</b>。發行者會顯示為不明。</p>
+        <div class="smartscreen" aria-hidden="true">
+          <div class="ss-title">Windows 已保護您的電腦</div>
+          <div class="ss-text">應用程式：MochiMate.exe<br>發行者：不明的發行者</div>
+          <div class="ss-buttons"><span class="ss-btn ss-mark">仍要執行</span><span class="ss-btn">不要執行</span></div>
+        </div>
+      </li>
+    </ol>
+    <p class="muted">如果瀏覽器說這個檔案「不常被下載」，請在下載清單中選「…」→ 保留；不同瀏覽器的文字會有些不同。
+       如果公司電腦封鎖了它，請洽詢公司的 IT 人員。<br>
+       待辦和備忘存在「文件\MochiMate」。不想再用時，刪除 exe 和這個資料夾即可。</p>
+  </section>
+
+  <!-- Mac hidden until the mac release has its zips (see the commit hiding it).
+  <section class="card" id="mac-start">
+    <h2>在 Mac 上第一次開啟</h2>
+    <p>Mac 版還沒有經過 Apple 公證，所以第一次開啟時 Mac 會阻擋。照下面的步驟允許一次，之後就能直接開啟。
+       請只開啟從這個頁面下載的檔案。</p>
+    <p class="muted">要下載哪一個？蘋果選單 → 關於這台 Mac：<b>晶片</b>是 Apple M1、M2 等就是 Apple 晶片；<b>處理器</b>是 Intel 就是 Intel 版。</p>
+    <ol class="steps">
+      <li><p>按兩下下載的 zip，把 <b>모찌메이트</b>（MochiMate）移到 <b>應用程式</b> 資料夾。</p></li>
+      <li>
+        <p>按兩下開啟。出現像這樣的視窗時，請按 <b>完成</b>（不要按丟到垃圾桶）。</p>
+        <div class="macos" aria-hidden="true">
+          <div class="mac-title">無法打開「모찌메이트」</div>
+          <div class="mac-text">Apple 無法驗證「모찌메이트」是否不含可能危害 Mac 或洩露隱私的惡意軟體。</div>
+          <span class="mac-btn blue ss-mark">完成</span><span class="mac-btn">丟到垃圾桶</span>
+        </div>
+      </li>
+      <li>
+        <p>打開蘋果選單 → <b>系統設定</b> → <b>隱私權與安全性</b>，往下捲動，在已阻擋的那一行旁邊按 <b>仍要打開</b>。</p>
+        <div class="macos row" aria-hidden="true">
+          <span class="mac-text">已阻擋「모찌메이트」以保護你的 Mac。</span><span class="mac-btn ss-mark">仍要打開</span>
+        </div>
+      </li>
+      <li><p>再按一次 <b>仍要打開</b>，輸入 Mac 密碼。<b>之後就會直接開啟，不再詢問。</b></p></li>
+      <li><p>詢問「輔助使用」時，按 <b>打開系統設定</b> 並開啟 MochiMate：複製時就會一併記下 LINE 的聊天室名稱。不開啟也能收集。</p></li>
+    </ol>
+    <p class="muted">macOS 14 以前，請改用 按右鍵 → 打開 → 打開，取代第 3、4 步。如果公司的 Mac 封鎖了它，請洽詢公司的 IT 人員。<br>
+       Mac 版不會自動更新：請在這裡下載新版，取代應用程式資料夾中的 App（再做一次第 2～4 步）。
+       待辦和備忘會留在「文件/MochiMate」。</p>
+  </section> -->
+
+  <footer><a href="privacy.html#en">隱私權政策（英文）</a> · <a href="fonts.html">字型授權</a> · <a href="mailto:gof9325@naver.com">聯絡我們</a></footer>
+</div>
+<script src="lang.js?v=ad3e61c7" defer></script>
+</body>
+</html>

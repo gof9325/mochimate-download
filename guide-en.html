@@ -7,7 +7,7 @@
 <meta name="description" content="Tasks, Keep, memos, groups, routines and the calendar: what MochiMate does and how to use it.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="mochi.png">
-<link rel="stylesheet" href="style.css?v=f3a94f5b">
+<link rel="stylesheet" href="style.css?v=4801b118">
 <style>body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }</style>
 </head>
 <body>
@@ -20,7 +20,7 @@
   <section class="card">
     <h1 class="title">User guide</h1>
     <p>To begin, <b>writing tasks</b> and <b>📥 Keep</b> are all you need. Look up the rest when you want it.</p>
-    <p class="toc"><a href="#todo">Today's tasks</a><a href="#keep">📥 Keep</a><a href="#memo">Memos</a><a href="#group">Groups</a><a href="#routine">Routines</a><a href="#calendar">Calendar</a><a href="#noday">Tasks without a date</a><a href="#search">Search</a><a href="#window">Window and display</a><a href="#login">Log in</a><a href="#backup">Saving and backup</a></p>
+    <p class="toc"><a href="#todo">Today's tasks</a><a href="#keep">📥 Keep</a><a href="#memo">Memos</a><a href="#group">Groups</a><a href="#area">Areas</a><a href="#routine">Routines</a><a href="#calendar">Calendar</a><a href="#noday">Tasks without a date</a><a href="#search">Search</a><a href="#window">Window and display</a><a href="#login">Log in</a><a href="#backup">Saving and backup</a></p>
     <p class="muted">The pictures show made-up examples. "Menu" is at the top right of the window; right-clicking an empty part of the window opens it too.<br>
        The English text is a draft. If something reads oddly, please <a href="mailto:gof9325@naver.com">email us</a>.</p>
   </section>
@@ -35,6 +35,7 @@
         <li><b>Edit</b> — double-click</li>
         <li><b>Order</b> — press and hold, then drag up or down</li>
         <li><b>Time</b> — right-click → "Set a time…". Typing 1430 is enough for 14:30; tasks with a time come first, in order</li>
+        <li><b>Time reminders</b> — when a task or routine reaches its time, a Windows or Mac notification tells you (not for done ones; in every area). "Menu → Time reminders" turns them off or moves them to "5 min before" or "10 min before"; "Send a test reminder" shows one. On a Mac, allow notifications once. They come only while MochiMate is running</li>
         <li><b>End date</b> — right-click → "End date". The task shows every day until then, until it is done</li>
         <li><b>Other days</b> — ‹ › beside the date. If something was left undone, a button to bring it to today shows at the bottom</li>
       </ul>
@@ -67,6 +68,7 @@
         <li><b>Make a task</b> — right-click a memo → "Make a task…"</li>
         <li><b>Link to a task</b> — "Link a task". Click "chat · time" under the task to go to that memo</li>
         <li>Copy several KakaoTalk messages together and who said them shows too</li>
+        <li><b>Write one yourself</b> — type in the "Write a memo" box below the memos and press Enter. Shift+Enter starts a new line. It gets ✏️, and right-click → "Edit…" changes it</li>
       </ul>
       <img class="shot" src="guide-memo-en.png" width="400" height="358" alt="A list of memos with labels and chat names" loading="lazy">
     </div>
@@ -85,6 +87,22 @@
       </ul>
       <img class="shot" src="guide-group-en.png" width="400" height="356" alt="A group with dates, and a task linked to a memo" loading="lazy">
     </div>
+  </section>
+
+  <section class="card" id="area">
+    <h2>Areas</h2>
+    <p>See your tasks, memos and routines apart by area, such as work and personal.</p>
+    <ul>
+      <li>Click <b>"All ⌄"</b> next to your name and pick "Work" or "Personal": only that area's tasks show. The progress bar, calendar, memos, routines, tasks without a date and search follow it</li>
+      <li>Tasks and groups added while an area is picked go into it</li>
+      <li>Move a group by right-clicking its title → <b>"Area"</b>; the tasks in it follow the group</li>
+      <li>For a task outside a group, a memo or a routine: right-click → "Area". A memo kept with Keep goes into the area picked now</li>
+      <li><b>"Show together"</b> in the same menu shows several areas at once. What you add then goes into the first of them</li>
+      <li>Right-click a memo → <b>"Room … always"</b> to give a chat room an area: memos kept from that room always go there</li>
+      <li>In <b>"Manage areas"</b> (in the same menu) you add areas, rename them, change their order and delete them. What was in a deleted one stays, with no area</li>
+      <li>Pick the <b>"Tabs it uses"</b> for each area. For example, with memos off in "Personal", only "Tasks | Calendar" shows while you look at Personal</li>
+      <li>Under "All", a group's title shows its area too. A task with no area shows under "All" only</li>
+    </ul>
   </section>
 
   <section class="card" id="routine">
@@ -145,7 +163,7 @@
     <div>
       <ul>
         <li><b>Move</b> — drag an empty part of the window</li>
-        <li><b>Fold</b> — the "Fold" button beside "Menu" leaves only the date line. To unfold, click "Open" in the same place</li>
+        <li><b>Fold</b> — the "Fold" button beside "Menu" leaves only the date and a line under it (how many are done, and what is next). To unfold, click "Open" in the same place</li>
         <li><b>Size, Always on top</b> — "Menu → Display"</li>
         <li><b>Themes and fonts</b> — "Menu → Display". The Cherry blossom and Rudolph themes and the three carried fonts (HEEJOY, Mona12, Cafe24 OnePrettyNight; Korean fonts) are all free</li>
         <li><b>Language</b>, <b>Open when Windows starts</b> — "Menu → MochiMate"</li>

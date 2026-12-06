@@ -37,6 +37,11 @@ nav { align-items: center; }
 .hero p { color: var(--muted); margin: 0; }
 .download { display: inline-block; margin-top: 24px; padding: 13px 32px; border-radius: 999px; background: var(--frame); color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; }
 .download:hover { background: #222; }
+/* The Mac button while the Mac version is in development (2026-12-06): beside Windows', greyed, not a link. */
+.download.soon { margin-left: 8px; background: #e6e8ec; color: #8a8d94; cursor: not-allowed; user-select: none; }
+.download.soon:hover { background: #e6e8ec; }
+.download.soon small { margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #fff; color: var(--muted); font-size: 12px; font-weight: 600; vertical-align: 2px; }
+@media (max-width: 600px) { .download.soon { margin-left: 0; } }
 .hero .under { margin-top: 10px; font-size: 14px; }
 .hero .under + .under { margin-top: 2px; }
 h3 .muted { font-weight: 400; margin-left: 6px; }

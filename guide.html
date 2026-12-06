@@ -7,7 +7,7 @@
 <meta name="description" content="할 일, 담기, 메모, 묶음, 루틴, 달력까지. 모찌메이트 기능과 쓰는 법.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="mochi.png">
-<link rel="stylesheet" href="style.css?v=f3a94f5b">
+<link rel="stylesheet" href="style.css?v=4801b118">
 </head>
 <body>
 <div class="wrap">
@@ -19,7 +19,7 @@
   <section class="card">
     <h1 class="title">사용 가이드</h1>
     <p>처음이라면 <b>할 일 적기</b>와 <b>📥 담기</b>만 알아도 충분해요. 나머지는 필요할 때 찾아보세요.</p>
-    <p class="toc"><a href="#todo">오늘 할 일</a><a href="#keep">📥 담기</a><a href="#memo">메모</a><a href="#group">묶음</a><a href="#routine">루틴</a><a href="#calendar">달력</a><a href="#noday">날짜 없는 할 일</a><a href="#search">검색</a><a href="#window">창과 화면</a><a href="#login">로그인</a><a href="#backup">저장과 백업</a></p>
+    <p class="toc"><a href="#todo">오늘 할 일</a><a href="#keep">📥 담기</a><a href="#memo">메모</a><a href="#group">묶음</a><a href="#area">영역</a><a href="#routine">루틴</a><a href="#calendar">달력</a><a href="#noday">날짜 없는 할 일</a><a href="#search">검색</a><a href="#window">창과 화면</a><a href="#login">로그인</a><a href="#backup">저장과 백업</a></p>
     <p class="muted">
        화면의 내용은 예시예요. 「메뉴」는 창 오른쪽 위에 있고, 창의 빈 곳을 오른쪽 클릭해도 열려요.</p>
   </section>
@@ -34,6 +34,7 @@
         <li><b>고치기</b> — 두 번 누르기</li>
         <li><b>순서</b> — 잠깐 누르고 있다가 위아래로 끌기</li>
         <li><b>시각</b> — 오른쪽 클릭 → 「시각 정하기…」. 1430이라고만 쳐도 14:30이 되고, 시각순으로 나와요</li>
+        <li><b>시각 알림</b> — 시각이 된 할 일과 루틴은 Windows·Mac 알림으로 알려 줘요(다 한 일은 빼고, 모든 영역). 「메뉴 → 시각 알림」에서 끄거나 「5분 전」·「10분 전」으로 바꾸고, 「알림 시험해 보기」로 확인해요. Mac은 처음 한 번 알림을 허용해 주세요. 모찌메이트가 켜져 있을 때만 와요</li>
         <li><b>종료 날짜</b> — 오른쪽 클릭 → 「종료 날짜」. 끝낼 때까지 그날까지 날마다 나와요</li>
         <li><b>다른 날</b> — 날짜 옆 ‹ ›. 못 끝낸 일이 있으면 아래에 「못 한 일 가져오기」가 나와요</li>
       </ul>
@@ -66,6 +67,7 @@
         <li><b>할 일로 만들기</b> — 메모를 오른쪽 클릭 → 「할 일 만들기…」</li>
         <li><b>할 일과 연결</b> — 「할 일 연결」. 할 일 아래의 「대화방 · 시각」을 누르면 그 메모로 가요</li>
         <li>카톡에서 말을 여러 개 함께 복사하면 발언자도 보여요</li>
+        <li><b>직접 쓰기</b> — 메모 아래의 「메모 쓰기」 칸에 적고 Enter. 줄을 바꾸려면 Shift+Enter. ✏️가 붙고, 오른쪽 클릭 → 「수정하기…」로 고칠 수 있어요</li>
       </ul>
       <img class="shot" src="guide-memo.png" width="400" height="358" alt="분류와 대화방 이름이 붙은 메모 목록" loading="lazy">
     </div>
@@ -84,6 +86,22 @@
       </ul>
       <img class="shot" src="guide-group.png" width="400" height="356" alt="기간이 있는 묶음과 메모에 연결된 할 일" loading="lazy">
     </div>
+  </section>
+
+  <section class="card" id="area">
+    <h2>영역</h2>
+    <p>업무와 개인처럼 할 일, 메모, 루틴을 영역으로 나눠 봐요.</p>
+    <ul>
+      <li>이름표 옆의 <b>「전체 ⌄」</b>를 눌러 「업무」나 「개인」을 고르면 그 영역의 할 일만 나와요. 진행 막대, 달력, 메모, 루틴, 날짜 없음, 검색도 같이 바뀌어요</li>
+      <li>영역을 고른 채로 추가한 할 일과 묶음은 그 영역에 들어가요</li>
+      <li>묶음은 제목을 오른쪽 클릭 → <b>「영역」</b>으로 옮기고, 묶음 안의 할 일은 묶음을 따라가요</li>
+      <li>묶음 밖의 할 일, 메모, 루틴은 오른쪽 클릭 → 「영역」. 담기로 만든 메모는 지금 고른 영역에 들어가요</li>
+      <li>같은 메뉴의 <b>「함께 보기」</b>로 여러 영역을 같이 볼 수 있어요. 그때 추가한 것은 첫 영역에 들어가요</li>
+      <li>메모를 오른쪽 클릭 → <b>「… 방은 늘」</b>로 대화방마다 영역을 정하면, 그 방에서 담은 메모는 늘 그 영역에 들어가요</li>
+      <li><b>「영역 관리」</b>(같은 메뉴 아래)에서 영역을 추가하고, 이름과 순서를 바꾸고, 지울 수 있어요. 지워도 그 안의 것은 영역 없이 남아요</li>
+      <li>영역마다 <b>「쓰는 탭」</b>을 골라요. 예를 들어 「개인」에서 메모를 끄면 개인을 볼 때 「할 일 | 달력」만 나와요</li>
+      <li>「전체」에서는 묶음 제목 옆에 영역 이름이 함께 나와요. 영역이 없는 할 일은 「전체」에서만 보여요</li>
+    </ul>
   </section>
 
   <section class="card" id="routine">
@@ -145,7 +163,7 @@
     <div>
       <ul>
         <li><b>옮기기</b> — 창의 빈 곳을 끌기</li>
-        <li><b>접기</b> — 「메뉴」 옆의 「접기」 버튼을 누르면 날짜 줄만 남아요. 다시 펴려면 그 자리의 「펼치기」</li>
+        <li><b>접기</b> — 「메뉴」 옆의 「접기」 버튼을 누르면 날짜와 그 아래 한 줄(몇 개 했는지, 다음 할 일)만 남아요. 다시 펴려면 그 자리의 「펼치기」</li>
         <li><b>크기, 항상 위에 표시</b> — 「메뉴 → 화면」</li>
         <li><b>테마와 글꼴</b> — 「메뉴 → 화면」. 벚꽃·루돌프 테마와 글꼴 3종(히조이체, 모나12, 카페24 고운밤)까지 모두 무료예요</li>
         <li><b>언어</b>, <b>윈도우 시작 시 실행</b> — 「메뉴 → 모찌메이트」</li>
